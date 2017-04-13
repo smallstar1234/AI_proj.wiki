@@ -12,4 +12,4 @@ _ATN.py_ Augmented Transition Network implemented using POS from NLTK python lib
 _unification_3.py_ implemented using unification python library.
 
 ### 5. Default reasoning meeting between 5 people.
-_meeting_.py_
+_meeting.py_
